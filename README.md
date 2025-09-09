@@ -1,7 +1,3 @@
-# polkaid
-A Polkadot-based DID for Polkadot Hackathon
-
-
 # PolkaID: Decentralized Identity Layer on AssetHub
 
 ## Abstract
